@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "flesheatingbug"
+            }
+        ],
+        "Category": "Multimedia",
+        "Description": "Change the volume by scrolling the mouse wheel anywhere on the panel this widget sits on.",
+        "Icon": "audio-volume-high",
+        "Id": "org.flesheatingbug.panelvolume",
+        "License": "GPL-2.0-or-later",
+        "Name": "Panel Volume",
+        "Version": "1.0.0",
+        "Website": "https://github.com/flesheatingbug/panel-volume",
+        "BugReportUrl": "https://github.com/flesheatingbug/panel-volume/issues"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.2"
+}
